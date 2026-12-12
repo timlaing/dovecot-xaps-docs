@@ -9,7 +9,7 @@
     "lint": "npm run format:check && npm run lint:markdown && npm run lint:spelling"
   },
   "devDependencies": {
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "cspell": "10.7.0",
     "markdownlint-cli2": "0.24.2"
   },
